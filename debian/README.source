@@ -1,0 +1,19 @@
+golang-github-jesseduffield-gocui
+===
+
+About commit: 4e4b1ea2993e7a421ecce352b0d4c154aa8bb892
+
+    There are discrepancies in 11 commits between two branches:
+
+        upstream and debian/sid.
+
+    branch      n(commit)   commit_fist                               commit_last
+    ----------------------------------------------------------------------------------------------------------
+    upstream    11 commits  d99ac1a5a23de099e34cb8723e51114bb2b44d23..ad0cd60f29f9b19bf16bdad675c22c1fdb8a42b2
+    debian/sid  11 commits  29aa0578b08b17ff2e6b9ba35464a7c47e8d93aa..5cccb9a09593e3d6fd550ab29dda1a7b69d9c254
+
+    upstream   : commits contain only unmodified upstream data.
+    debian/sid : each commit contains exactly the same data as upstream,
+                 but with the addition of the debian/ directory.
+
+    This commit merges these discrepancies into a single branch: debian/sid.
